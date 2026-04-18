@@ -54,8 +54,7 @@ neighborhood-app/
 <h2>🚀 Installation</h2>
 
 <pre>
-git clone https://github.com/yourusername/neighborhood-app.git
-cd neighborhood-app
+https://github.com/sravan123-code/NEIGHBORHOOD-APP-MASTER/
 </pre>
 
 <p>Open <b>index.html</b> in your browser.</p>
@@ -112,7 +111,6 @@ cd neighborhood-app
 
 <p>
 <b>Sravan Achari</b><br>
-🔗 GitHub: https://github.com/sravan123-code <br>
 🔗 LinkedIn: https://linkedin.com/in/sravan-achari/
 </p>
 
